@@ -1,0 +1,17 @@
+# Object files
+*.o
+
+# Compiled executable
+minishell
+
+# Core dumps
+core
+core.*
+
+# Editor files
+*~
+*.swp
+*.swo
+
+# System files
+.DS_Store
